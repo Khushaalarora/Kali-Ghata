@@ -2,7 +2,7 @@
 
 > **Academic Project Notice:** This website was developed as part of the Website Development assignment for IIM Bangalore's BBA programme. It is an independent student project created for educational purposes and is not the official website of Kali Ghata or commissioned by the business.
 
-An interactive web catalog for Kali Ghata (est. 1987), a traditional Indian sweets and food store in Uttam Nagar, New Delhi, designed for effortless menu browsing and order enquiries.
+An interactive web catalog for **Kali Ghata (est. 1987)**, a traditional Indian sweets and food store in Uttam Nagar, New Delhi, designed for effortless menu browsing and order enquiries.
 
 
 ---
