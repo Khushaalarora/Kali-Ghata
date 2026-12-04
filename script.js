@@ -1,6 +1,3 @@
-// Business details and menu data for the Kali Ghata website.
-// Menu names and legible prices are transcribed from the supplied menu photos.
-// Items with unclear prices are listed as "Ask price" instead of guessing.
 
 window.KALI_GHATA = {
     business: {
@@ -112,7 +109,7 @@ window.KALI_GHATA = {
         { id: "amritsari-kulcha", category: "combos", name: "Amritsari Kulcha + Pindi Chole (1 pc)", price: 100 },
         { id: "rajma-rice", category: "combos", name: "Rajma + Rice", price: 100 },
         { id: "purani-dilli-chole-rice", category: "combos", name: "Purani Dilli Ke Chole Rice", price: 100 },
-        { id: "makki-roti-sarso-saag", category: "combos", name: "Makki Di Roti + Sarso Da Saag", price: 190 },
+        { id: "makki-roti-sarso-saag", category: "combos", name: "Makki Di Roti + Sarso Da Saag (with Chhach & Gur, seasonal)", price: 190 },
         { id: "rice-noodles-combo", category: "combos", name: "Rice / Noodles + Chilly Paneer / Manchurian Gravy", price: 120 },
         { id: "paneer-thali", category: "combos", name: "Paneer + Yellow Dal + Subji + Rice + Tawa Chapati + Raita + Salad", price: 225 },
         { id: "special-thali", category: "combos", name: "Special Thali with Dal Makhani, Pulao, Raita, Salad, Sweet & Papad", price: 250 },
@@ -123,12 +120,19 @@ window.KALI_GHATA = {
         { id: "masala-dosa", category: "south", name: "Masala Dosa", price: null },
         { id: "paper-dosa", category: "south", name: "Paper Dosa", price: null },
         { id: "onion-masala-dosa", category: "south", name: "Onion Masala Dosa", price: null },
+        { id: "onion-dosa", category: "south", name: "Onion Dosa", price: null },
         { id: "paneer-dosa", category: "south", name: "Paneer Dosa", price: null },
         { id: "mysore-dosa", category: "south", name: "Mysore Dosa", price: null },
         { id: "mysore-masala-dosa", category: "south", name: "Mysore Masala Dosa", price: null },
         { id: "onion-rawa-dosa", category: "south", name: "Onion Rawa Dosa", price: null },
+        { id: "onion-rawa-masala-dosa", category: "south", name: "Onion Rawa Masala Dosa", price: null },
+        { id: "rawa-masala-dosa", category: "south", name: "Rawa Masala Dosa", price: null },
+        { id: "cheese-dosa", category: "south", name: "Cheese Dosa", price: null },
+        { id: "gun-powder-dosa", category: "south", name: "Gun Powder Dosa", price: null },
         { id: "plain-uttapam", category: "south", name: "Plain Uttapam", price: null },
         { id: "mix-veg-uttapam", category: "south", name: "Mix Veg Uttapam", price: null },
+        { id: "veg-cheese-uttapam", category: "south", name: "Veg Cheese Uttapam", price: null },
+        { id: "onion-uttapam", category: "south", name: "Onion Uttapam", price: null },
         { id: "medhu-vada", category: "south", name: "Medhu Vada (2 pc)", price: null },
         { id: "dahi-vada", category: "south", name: "Dahi Vada (2 pc)", price: null },
         { id: "idli", category: "south", name: "Idli (2 pc)", price: null },
@@ -218,9 +222,6 @@ window.KALI_GHATA = {
 };
 
 
-// KALI GHATA WEBSITE — INTERACTIONS
-// Menu, cart and WhatsApp order text use plain JavaScript.
-// GSAP and ScrollTrigger are used only for visual motion and scroll effects.
 
 document.addEventListener("DOMContentLoaded", function () {
     const business = window.KALI_GHATA.business;
@@ -229,6 +230,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const giftData = window.KALI_GHATA.giftBoxes;
     const animationReady = typeof window.gsap !== "undefined" && typeof window.ScrollTrigger !== "undefined";
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reducedMotion) document.body.classList.add("reduce-motion");
 
     let cart = [];
     let activeSearch = "";
@@ -236,7 +238,6 @@ document.addEventListener("DOMContentLoaded", function () {
     let activeGift = 0;
     let toastTimer = null;
 
-    // Small helper to show a temporary message.
     function showToast(message) {
         const toast = document.getElementById("toast");
         if (!toast) return;
@@ -248,7 +249,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }, 2200);
     }
 
-    // Mobile navigation opens and closes when the menu button is clicked.
     const navToggle = document.getElementById("nav-toggle");
     const navLinks = document.getElementById("nav-links");
 
@@ -267,7 +267,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-    // Menu categories are shown as a long paper menu with a side index.
     const categoryDetails = [
         { id: "snacks", label: "Quick bites", hindi: "झटपट", number: "01" },
         { id: "north", label: "North Indian mains", hindi: "उत्तर भारतीय", number: "02" },
@@ -362,7 +361,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     renderMenu();
 
-    // Sidebar links jump to their section in the long menu.
     const menuSidebarLinks = document.querySelectorAll("[data-menu-jump]");
     for (let i = 0; i < menuSidebarLinks.length; i++) {
         menuSidebarLinks[i].addEventListener("click", function () {
@@ -375,7 +373,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // Keep the menu index highlight aligned with the section being read.
     window.addEventListener("scroll", function () {
         const menuSection = document.getElementById("menu");
         if (!menuSection) return;
@@ -392,7 +389,6 @@ document.addEventListener("DOMContentLoaded", function () {
         if (activeId !== "") setActiveMenuLink(activeId);
     });
 
-    // Search checks dish names across every menu category.
     const menuSearch = document.getElementById("menu-search");
     if (menuSearch) {
         menuSearch.addEventListener("input", function () {
@@ -401,7 +397,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // Shopping bag: add, increase or decrease an item's quantity.
     function findMenuItem(itemId) {
         for (let i = 0; i < menuData.length; i++) {
             if (menuData[i].id === itemId) return menuData[i];
@@ -580,7 +575,6 @@ document.addEventListener("DOMContentLoaded", function () {
     if (orderName) orderName.addEventListener("input", updateCart);
     if (orderNote) orderNote.addEventListener("input", updateCart);
 
-    // Food category carousel. The text, dish photo and background change together.
     const counterSection = document.getElementById("counters");
     const counterKicker = document.getElementById("counter-kicker");
     const counterTitle = document.getElementById("counter-title");
@@ -591,20 +585,6 @@ document.addEventListener("DOMContentLoaded", function () {
     const counterCurrent = document.getElementById("counter-current");
     const counterLink = document.getElementById("counter-link");
     const counterTabs = document.querySelectorAll("#counter-tabs button[data-counter]");
-
-    function chooseMenuCategory(category) {
-        activeSearch = "";
-        if (menuSearch) menuSearch.value = "";
-        renderMenu();
-        setActiveMenuLink(category);
-        const targetCategory = document.getElementById("menu-category-" + category);
-        const menuSection = document.getElementById("menu");
-        if (targetCategory) {
-            targetCategory.scrollIntoView({ behavior: "smooth", block: "start" });
-        } else if (menuSection) {
-            menuSection.scrollIntoView({ behavior: "smooth", block: "start" });
-        }
-    }
 
     function showCounter(index) {
         if (!counterSection || countersData.length === 0) return;
@@ -627,9 +607,9 @@ document.addEventListener("DOMContentLoaded", function () {
             counterImage.setAttribute("src", item.image);
             counterImage.setAttribute("alt", item.alt);
             counterImage.classList.toggle("photo-image", item.photo === true);
-            counterCurrent.textContent = String(activeCounter + 1).padStart(2, "0");
+            counterCurrent.textContent = activeCounter + 1 < 10 ? "0" + (activeCounter + 1) : String(activeCounter + 1);
             counterLink.textContent = item.button + " ↗";
-            counterLink.setAttribute("href", item.link);
+            counterLink.setAttribute("href", "#menu-category-" + item.menuCategory);
 
             for (let i = 0; i < counterTabs.length; i++) {
                 counterTabs[i].classList.toggle("active", i === activeCounter);
@@ -667,13 +647,14 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     if (counterLink) {
-        counterLink.addEventListener("click", function (event) {
-            event.preventDefault();
-            chooseMenuCategory(countersData[activeCounter].menuCategory);
+        counterLink.addEventListener("click", function () {
+            activeSearch = "";
+            if (menuSearch) menuSearch.value = "";
+            renderMenu();
+            setActiveMenuLink(countersData[activeCounter].menuCategory);
         });
     }
 
-    // Swipe left or right over the dish visual to browse categories on touch screens.
     const counterVisual = document.getElementById("counter-visual");
     let counterTouchStart = null;
     if (counterVisual) {
@@ -693,7 +674,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // Mithai deck: visitors can flick the gift boxes with arrows or a horizontal swipe.
     const deckStage = document.getElementById("deck-stage");
     const deckIndex = document.getElementById("deck-index");
     const deckTitle = document.getElementById("deck-title");
@@ -769,7 +749,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // Simple hover and pointer interaction for the hero product photograph.
     const heroDish = document.getElementById("hero-dish");
     if (heroDish && animationReady && !reducedMotion) {
         heroDish.addEventListener("pointermove", function (event) {
@@ -783,7 +762,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // Animations are kept separate from the business logic above.
     function startVisualMotion() {
         if (!animationReady || reducedMotion) return;
         const gsap = window.gsap;
@@ -825,7 +803,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }, { once: true });
     }
 
-    // Lightweight custom cursor for laptops and desktop computers only.
     function startCursor() {
         if (!animationReady || reducedMotion || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
         const cursor = document.getElementById("custom-cursor");
@@ -843,7 +820,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-    // Set up the page, then remove the loading screen even if GSAP does not load.
     function finishLoading() {
         const loader = document.getElementById("loader");
         if (loader) loader.classList.add("is-done");
@@ -860,6 +836,5 @@ document.addEventListener("DOMContentLoaded", function () {
         setTimeout(finishLoading, 950);
     }
 
-    // Safety net in case a third-party animation script is blocked.
     setTimeout(finishLoading, 4500);
 });
