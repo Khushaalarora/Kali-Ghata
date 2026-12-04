@@ -40,7 +40,6 @@ Kali-Ghata/
 ├── style.css
 ├── script.js
 ├── README.md
-├── IMAGE-SOURCES.txt
 │
 └── images/
     ├── kali-ghata-logo.webp
