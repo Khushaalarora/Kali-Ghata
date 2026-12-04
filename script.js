@@ -1,4 +1,3 @@
-
 window.KALI_GHATA = {
     business: {
         name: "Kali Ghata",
