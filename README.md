@@ -1,4 +1,4 @@
-Kali Ghata Website Project
+# Kali Ghata – Website Project
 
 A website developed as an academic project to showcase Kali Ghata, a traditional Indian sweets and snacks store located in Uttam Nagar, New Delhi.
 
