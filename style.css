@@ -1,8 +1,3 @@
-/* KALI GHATA — ORIGINAL VISUAL SYSTEM
-   Inspired by the supplied festive artwork and the interaction structure of Swadishtam.
-   Brand red: #e21c2a | Festive pink: #cf2d79 | Emerald: #075b4b | Gold: #e7b94f
-*/
-
 :root {
     --red: #e21c2a;
     --pink: #cf2d79;
@@ -29,10 +24,9 @@ img { display: block; max-width: 100%; }
 button, input { font: inherit; }
 a { color: inherit; text-decoration: none; }
 button { cursor: pointer; }
-.hidden { display: none !important; }
+.hidden { display: none; }
 .eyebrow { margin: 0 0 14px; font-size: 11px; line-height: 1.4; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 
-/* Intro loader */
 .loader { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; background: var(--emerald-dark); color: var(--gold); transition: opacity .7s ease, visibility .7s ease; }
 .loader img { width: 112px; height: 112px; object-fit: contain; border: 4px solid var(--gold); background: white; }
 .loader span { font-size: 10px; letter-spacing: .18em; }
@@ -41,8 +35,6 @@ button { cursor: pointer; }
 .loader.is-done { opacity: 0; visibility: hidden; }
 @keyframes loaderRun { from { transform: translateX(-110%); } to { transform: translateX(360%); } }
 
-/* Navigation */
-/* Academic project notice strip */
 .project-notice {
     min-height: 42px;
     padding: 9px 22px;
@@ -78,15 +70,15 @@ button { cursor: pointer; }
 .cart-count { display: inline-flex; width: 21px; height: 21px; align-items: center; justify-content: center; border-radius: 50%; background: var(--gold); color: var(--ink); font-size: 10px; font-weight: 800; }
 .nav-toggle { display: none; border: 1px solid rgba(255,255,255,.5); padding: 8px 12px; background: transparent; color: white; font-size: 20px; }
 
-/* Hero */
-.hero { position: relative; min-height: min(900px, calc(100svh - var(--nav-height))); padding: clamp(30px, 4vw, 58px) var(--gutter) 78px; overflow: hidden; display: grid; grid-template-rows: auto 1fr auto; background-color: var(--pink); color: white; isolation: isolate; }
+.hero { position: relative; min-height: min(900px, calc(100svh - var(--nav-height))); padding: clamp(30px, 4vw, 58px) var(--gutter) 78px; overflow: hidden; display: grid; grid-template-rows: 1fr auto; background-color: var(--pink); color: white; isolation: isolate; }
 .hero-pattern { position: absolute; inset: 0; z-index: -1; opacity: .18; background-image: radial-gradient(circle at center, transparent 0 28px, #f7b0b7 29px 31px, transparent 32px), radial-gradient(circle at center, transparent 0 62px, #f4bb7c 63px 66px, transparent 67px); background-size: 170px 170px, 250px 250px; background-position: 0 0, 55px 70px; }
 .hero::before { position: absolute; z-index: -1; top: -17%; left: 49%; width: 13%; height: 135%; background: var(--emerald); content: ""; border-left: 5px solid var(--gold); border-right: 5px solid var(--gold); transform: rotate(1deg); }
-.hero-kicker { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 0; color: #ffe6ad; font-size: 10px; font-weight: 800; letter-spacing: .15em; }
+.hero-copy { position: relative; z-index: 2; width: 74%; margin-left: 2%; }
+.hero-kicker { display: flex; align-items: center; justify-content: flex-start; gap: 12px; margin: 0 0 clamp(20px, 2.5vw, 34px); color: #ffe6ad; font-size: 10px; font-weight: 800; letter-spacing: .15em; }
 .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 5px rgba(231,185,79,.18); }
 .hero-kicker-star { color: var(--gold); }
 .hero-stage { position: relative; min-height: 500px; display: flex; align-items: center; }
-.hero-title { position: relative; z-index: 2; width: 74%; margin: 0 0 0 2%; font-family: var(--display); font-size: clamp(78px, 13vw, 190px); font-weight: 750; line-height: .76; letter-spacing: -.075em; text-transform: uppercase; }
+.hero-title { position: relative; z-index: 2; width: 100%; margin: 0; font-family: var(--display); font-size: clamp(78px, 13vw, 190px); font-weight: 750; line-height: .76; letter-spacing: -.075em; text-transform: uppercase; }
 .hero-line { display: block; width: max-content; max-width: 100%; }
 .hero-line-top { color: #fff6e9; text-shadow: 3px 5px 0 rgba(61,18,39,.12); }
 .hero-line-bottom { margin: 38px 0 0 10%; color: #fff6e9; }
@@ -110,14 +102,12 @@ button { cursor: pointer; }
 .hero-marquee { position: absolute; right: 0; bottom: 0; left: 0; min-height: 34px; padding: 8px 0; display: flex; justify-content: space-around; gap: 20px; background: var(--emerald-dark); color: #f8e6b4; font-size: 9px; font-weight: 800; letter-spacing: .14em; white-space: nowrap; }
 .hero-marquee b { color: var(--gold); }
 
-/* Statement / about */
 .statement { position: relative; padding: clamp(90px, 13vw, 190px) var(--gutter) clamp(85px, 10vw, 140px); background: var(--cream); text-align: center; overflow: hidden; }
 .statement .eyebrow { color: var(--pink-deep); }
 .statement-text { max-width: 1250px; margin: 0 auto; font-family: var(--display); font-size: clamp(35px, 6.2vw, 86px); font-weight: 500; line-height: 1.08; letter-spacing: -.04em; }
 .statement-text span { color: var(--pink); white-space: nowrap; }
 .statement-foot { max-width: 1100px; margin: 42px auto 0; padding-top: 18px; display: flex; justify-content: space-between; border-top: 1px solid var(--line); color: var(--muted); font-size: 9px; font-weight: 800; letter-spacing: .16em; }
 
-/* Full-screen food counter carousel */
 .counters {
     position: relative;
     min-height: clamp(560px, 58svh, 640px);
@@ -327,7 +317,6 @@ button { cursor: pointer; }
     color: #c92d42;
 }
 
-/* Mithai deck */
 .mithai { position: relative; padding: clamp(85px, 11vw, 150px) var(--gutter) 115px; background: var(--pink); color: white; overflow: hidden; }
 .mithai::before { position: absolute; inset: 0; content: ""; opacity: .15; background-image: url("images/festive-brand-artwork.webp"); background-size: 460px auto; background-repeat: repeat; mix-blend-mode: screen; }
 .mithai-head { position: relative; z-index: 1; max-width: 1100px; margin: 0 auto 25px; display: flex; justify-content: space-between; gap: 45px; align-items: end; }
@@ -355,11 +344,8 @@ button { cursor: pointer; }
 .mithai-cta > span { color: #ffe3ab; font-size: 9px; font-weight: 800; letter-spacing: .17em; }
 .mithai-ghost { position: absolute; right: -1%; bottom: -120px; margin: 0; color: rgba(255,255,255,.08); font-family: "Tiro Devanagari Hindi", serif; font-size: clamp(170px, 26vw, 380px); line-height: 1; pointer-events: none; }
 
-
-/* Food photo gallery: transparent Pexels cut-outs sit on their own designed panels. */
 .menu-category-photo { width: 72px; height: 64px; flex: none; object-fit: contain; }
 
-/* Menu table and paper card */
 .menu-section { position: relative; padding: clamp(80px, 10vw, 140px) var(--gutter) 75px; background: #8a3a2a; background-image: radial-gradient(circle at 20% 18%, rgba(247,193,120,.2), transparent 24%), radial-gradient(circle at 80% 70%, rgba(34,14,9,.26), transparent 33%), repeating-linear-gradient(95deg, rgba(255,255,255,.035) 0 1px, transparent 1px 11px); color: white; overflow: hidden; }
 .menu-table-top { max-width: 1000px; margin: 0 auto 36px; text-align: center; }
 .menu-table-top .eyebrow { color: var(--gold); }
@@ -404,7 +390,6 @@ button { cursor: pointer; }
 .menu-bottom-note { max-width: 1160px; margin: 34px auto 0; display: flex; justify-content: space-between; color: #f4d4c7; font-size: 10px; font-weight: 800; letter-spacing: .13em; }
 .menu-bottom-note a { color: var(--gold); }
 
-/* Ratings: a quiet paper receipt, matching the refined ending */
 .reviews {
     position: relative;
     padding: clamp(70px, 8vw, 105px) var(--gutter);
@@ -451,7 +436,6 @@ button { cursor: pointer; }
 .receipt-bars { height: 30px; margin: 16px 8px 11px; background: repeating-linear-gradient(90deg, #3a2b20 0 2px, transparent 2px 4px, #3a2b20 4px 5px, transparent 5px 8px); }
 .receipt-foot { display: block; color: #9b866d; text-align: center; font-size: 7px; letter-spacing: .1em; }
 
-/* Visit section: refined editorial split with the actual Kali Ghata storefront */
 .visit {
     padding: clamp(70px, 8vw, 105px) var(--gutter);
     display: grid;
@@ -475,7 +459,6 @@ button { cursor: pointer; }
 .visit-photo-wrap img { width: 100%; height: auto; object-fit: contain; }
 .visit-photo-wrap span { position: absolute; right: 12px; bottom: 12px; padding: 9px 12px; background: var(--paper); color: var(--ink); font-size: 8px; letter-spacing: .1em; }
 
-/* Signboard footer */
 .footer { background: #160f0d; color: white; }
 .footer-awning { height: 85px; position: relative; overflow: hidden; background: #e8bb52; }
 .footer-awning::before { position: absolute; inset: 0; content: ""; background: repeating-linear-gradient(90deg, #f8e7c3 0 75px, #c92d4b 75px 150px); transform: perspective(150px) rotateX(-5deg) scale(1.05); transform-origin: top; }
@@ -513,7 +496,6 @@ button { cursor: pointer; }
 .footer-bottom { max-width: 1140px; margin: 0 auto; padding-top: 18px; display: flex; justify-content: space-between; gap: 15px; border-top: 1px solid #594132; color: #8f7a67; font-size: 9px; font-weight: 800; letter-spacing: .12em; }
 .footer-bottom a { color: var(--gold); }
 
-/* Cart drawer */
 .drawer { position: fixed; inset: 0; z-index: 200; visibility: hidden; pointer-events: none; }
 .drawer.is-open { visibility: visible; pointer-events: auto; }
 .drawer-scrim { position: absolute; inset: 0; background: rgba(15,10,7,.65); opacity: 0; transition: opacity .3s ease; }
@@ -547,7 +529,6 @@ button { cursor: pointer; }
 .mobile-actionbar { display: none; }
 .custom-cursor { position: fixed; top: 0; left: 0; z-index: 500; width: 13px; height: 13px; margin: -6px 0 0 -6px; border: 2px solid white; border-radius: 50%; background: var(--red); pointer-events: none; opacity: 0; }
 
-/* Responsive layouts */
 @media (max-width: 1000px) {
     .nav { grid-template-columns: 80px 1fr auto auto; gap: 18px; }
     .nav-note { display: none; }
@@ -570,7 +551,8 @@ button { cursor: pointer; }
     .nav-links.open { display: flex; }
     .nav-links a { padding: 13px 5px; border-bottom: 1px solid rgba(255,255,255,.12); }
     .hero { min-height: 790px; min-height: calc(100svh - 68px); padding: 30px 20px 82px; }
-    .hero-kicker { flex-wrap: wrap; gap: 7px; font-size: 8px; }
+    .hero-copy { width: 100%; margin: 0; }
+    .hero-kicker { flex-wrap: wrap; justify-content: flex-start; gap: 7px; margin-bottom: 20px; font-size: 8px; }
     .hero::before { left: 48%; width: 19%; }
     .hero-stage { min-height: 530px; align-items: flex-start; padding-top: 45px; }
     .hero-title { width: 100%; margin: 0; font-size: clamp(64px, 17vw, 112px); line-height: .82; }
@@ -671,7 +653,10 @@ button { cursor: pointer; }
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+body.reduce-motion *, body.reduce-motion *::before, body.reduce-motion *::after {
+    animation: none;
+    transition: none;
 }
 
 @media (min-width: 761px) and (max-width: 1050px) {
@@ -683,7 +668,6 @@ button { cursor: pointer; }
     .counter-tabs button { padding: 0 10px; font-size: 9px; }
 }
 
-/* PAPER MENU REDESIGN — wooden tabletop with a long, book-style menu */
 .menu-section {
     padding: 58px 22px 105px;
     color: #2d1b15;
