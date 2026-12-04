@@ -46,10 +46,16 @@ Kali-Ghata/
     ├── kali-ghata-logo.webp
     ├── kali-ghata-storefront.webp
     ├── festive-brand-artwork.webp
+    ├── menu-tabletop.webp
+    ├── mithai-gift-box-mint.webp
+    ├── mithai-gift-box-peach.webp
+    ├── original-menu-page-1.png
+    ├── original-menu-page-2.png
+    ├── paneer-curry-kadai-1100.webp
+    ├── paneer-tikka-skewers-1100.webp
     ├── premium-mithai-gift-box.webp
     ├── samosa-board-1100.webp
-    ├── paneer-curry-kadai-1100.webp
-    └── other website images
+    └── veg-noodles-plate-1100.webp
 ```
 
 ## Live Website
