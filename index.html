@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#075b4b">
+    <meta name="description" content="Kali Ghata Traditional Indian Sweets, snacks and restaurant favourites in Uttam Nagar, New Delhi. Established 1987.">
+    <title>Kali Ghata | Sweet & Savoury Since 1987</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..800,20..100&family=Instrument+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js" defer></script>
+</head>
+<body class="is-loading">
+    <div class="project-notice" role="note">
+        <span>Student project · Made with the owner's permission · Not Kali Ghata's official website</span>
+        <a href="#project-note">Read the note</a>
+    </div>
+    <div class="loader" id="loader" aria-hidden="true">
+        <img src="images/kali-ghata-logo.webp" alt="">
+        <span>MADE FOR SHARING · EST. 1987</span>
+        <div class="loader-line"><i></i></div>
+    </div>
+
+    <header class="nav" id="site-nav">
+        <a class="nav-brand" href="#top" aria-label="Kali Ghata, back to top">
+            <img src="images/kali-ghata-logo.webp" alt="Kali Ghata Traditional Indian Sweets">
+        </a>
+        <p class="nav-note">TRADITIONAL INDIAN SWEETS <span>✦</span> EST. 1987</p>
+        <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+            <a href="#top">Home</a>
+            <a href="#about">About</a>
+            <a href="#counters">Food counters</a>
+            <a href="#mithai">Mithai</a>
+            <a href="#menu">Menu</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#visit">Visit</a>
+        </nav>
+        <button class="nav-order" type="button" data-open-cart>Your order <span class="cart-count" data-cart-count>0</span></button>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation">☰</button>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="top" aria-labelledby="hero-title">
+            <div class="hero-pattern" aria-hidden="true"></div>
+            <div class="hero-stage">
+                <div class="hero-copy">
+                    <p class="hero-kicker"><span class="status-dot"></span> UTTAM NAGAR · NEW DELHI <span class="hero-kicker-star">✦</span> SINCE 1987</p>
+                    <h1 class="hero-title" id="hero-title"><span class="hero-line hero-line-top">Sweet</span><span class="hero-line hero-line-bottom"><span class="emphasis">&amp;</span> savoury.</span></h1>
+                </div>
+                <div class="hero-dish" id="hero-dish">
+                    <img src="images/premium-mithai-gift-box.webp" alt="Kali Ghata premium mithai gift box with traditional sweets" draggable="false">
+                    <span class="hero-dish-tag">A LITTLE BOX<br>OF HAPPINESS</span>
+                </div>
+                <span class="hero-side-note">TRADITION TASTES GOOD</span>
+            </div>
+            <div class="hero-foot">
+                <p>Mithai, namkeen, bakery, Chinese and North Indian favourites. A whole lot of flavour, under one roof.</p>
+                <div class="hero-actions">
+                    <a class="pill-button pill-button-cream" href="#menu">Explore the menu <span>↓</span></a>
+                    <a class="pill-button pill-button-outline" href="https://www.google.com/maps/search/?api=1&query=Kali+Ghata+Arya+Samaj+Road+Uttam+Nagar+New+Delhi">Get directions ↗</a>
+                </div>
+            </div>
+            <div class="hero-marquee" aria-hidden="true"><span>PURE DESI GHEE SWEETS</span><b>✦</b><span>TRADITIONAL INDIAN SWEETS</span><b>✦</b><span>ESTABLISHED 1987</span><b>✦</b><span>MADE FOR SHARING</span></div>
+        </section>
+
+        <section class="statement" id="about">
+            <p class="eyebrow">A LEGACY OF FLAVOUR</p>
+            <p class="statement-text" data-fill>Since 1987, Kali Ghata has brought together traditional Indian sweets, familiar snacks and hearty food favourites in Uttam Nagar. <span lang="hi">मिठास भी, स्वाद भी।</span></p>
+            <div class="statement-foot"><span>EST. 1987</span><span>ARYA SAMAJ ROAD · NEW DELHI</span></div>
+        </section>
+
+        <section class="counters theme-mithai" id="counters" aria-label="Explore Kali Ghata's food counters">
+            <div class="counter-topline">
+                <span>02 / FROM THE COUNTERS</span>
+                <span>CHOOSE A CRAVING</span>
+            </div>
+            <div class="counter-content" aria-live="polite">
+                <div class="counter-copy">
+                    <p class="eyebrow" id="counter-kicker">THE SWEET COUNTER</p>
+                    <p class="counter-number"><span id="counter-current">01</span><i></i><span id="counter-total">05</span></p>
+                    <h2 id="counter-title">Mithai</h2>
+                    <p class="counter-hindi" id="counter-hindi" lang="hi">मिठाई</p>
+                    <p class="counter-description" id="counter-description">Traditional Indian sweets and gift boxes for the moments worth celebrating.</p>
+                    <a class="pill-button pill-button-cream" href="#menu" id="counter-link" href="#menu-category-mithai">Explore mithai ↗</a>
+                </div>
+                <div class="counter-visual" id="counter-visual">
+                    <span class="counter-watermark" id="counter-watermark" aria-hidden="true" lang="hi">मिठाई</span>
+                    <img id="counter-image" class="photo-image" src="images/premium-mithai-gift-box.webp" alt="Kali Ghata premium mithai gift box" draggable="false">
+                </div>
+            </div>
+            <div class="counter-controls">
+                <button class="circle-control" id="counter-prev" type="button" aria-label="Previous food category">←</button>
+                <div class="counter-tabs" id="counter-tabs" aria-label="Choose a food category">
+                    <button class="active" type="button" data-counter="0" aria-pressed="true">Mithai <span lang="hi">मिठाई</span></button>
+                    <button type="button" data-counter="1">Namkeen <span lang="hi">नमकीन</span></button>
+                    <button type="button" data-counter="2">North Indian <span lang="hi">उत्तर भारतीय</span></button>
+                    <button type="button" data-counter="3">Chinese <span lang="hi">चाइनीज़</span></button>
+                    <button type="button" data-counter="4">Tandoori <span lang="hi">तंदूरी</span></button>
+                </div>
+                <button class="circle-control" id="counter-next" type="button" aria-label="Next food category">→</button>
+            </div>
+        </section>
+
+        <section class="mithai" id="mithai">
+            <div class="mithai-head">
+                <div>
+                    <p class="eyebrow">FROM THE SWEETS COUNTER · <span lang="hi">मिठाई</span></p>
+                    <h2>Give the good<br><span class="emphasis">stuff.</span></h2>
+                </div>
+                <p>From traditional mithai to beautifully packed gift boxes, take a closer look at the sweet side of Kali Ghata.</p>
+            </div>
+            <div class="deck" id="mithai-deck">
+                <p class="deck-hint">DRAG THE BOX OR USE THE ARROWS</p>
+                <div class="deck-stage" id="deck-stage" tabindex="0" role="group" aria-label="Mithai gift box carousel. Use arrow keys to browse.">
+                    <div class="deck-card deck-card-back deck-card-two"><img src="images/mithai-gift-box-mint.webp" alt="Mint green Kali Ghata ladoo gift box"></div>
+                    <div class="deck-card deck-card-back deck-card-one"><img src="images/mithai-gift-box-peach.webp" alt="Peach Kali Ghata mithai gift box"></div>
+                    <div class="deck-card deck-card-front"><img src="images/premium-mithai-gift-box.webp" alt="Premium Kali Ghata mithai gift box"></div>
+                </div>
+                <div class="deck-foot">
+                    <div><span class="deck-index" id="deck-index">01 / 03</span><h3 id="deck-title">Premium mithai collection</h3><p id="deck-caption">Traditional sweets packed for sharing and celebration.</p></div>
+                    <div class="deck-arrows"><button type="button" id="deck-prev" aria-label="Previous gift box">←</button><button type="button" id="deck-next" aria-label="Next gift box">→</button></div>
+                </div>
+            </div>
+            <div class="mithai-cta"><a class="pill-button pill-button-dark" href="https://wa.me/919205150220?text=Hello%20Kali%20Ghata%2C%20I%20would%20like%20to%20enquire%20about%20mithai%20and%20gift%20boxes.">Ask about gift boxes ↗</a><span>GIFTING · FESTIVALS · EVERYDAY SWEETNESS</span></div>
+            <p class="mithai-ghost" aria-hidden="true" lang="hi">मिठाई</p>
+        </section>
+
+
+        <section class="menu-section" id="menu">
+            <div class="menu-card-wrap">
+                <div class="menu-card" id="menu-card">
+                    <div class="menu-paper-top">
+                        <div class="menu-paper-heading">
+                            <p class="menu-paper-kicker">THE MENU · <span lang="hi">मेन्यू</span></p>
+                            <h3>Order for <span class="emphasis">delivery.</span></h3>
+                            <p>Add your favourites and send an order enquiry on WhatsApp. Kali Ghata confirms availability and the final total.</p>
+                        </div>
+                        <label class="menu-search">
+                            <span>⌕</span>
+                            <input id="menu-search" type="text" aria-label="Search the menu" placeholder="Search paneer, dosa, samosa...">
+                        </label>
+                    </div>
+
+                    <div class="menu-paper-layout">
+                        <aside class="menu-sidebar">
+                            <p class="menu-sidebar-title">BROWSE MENU</p>
+                            <nav class="menu-side-links" id="menu-sidebar-links" aria-label="Menu categories">
+                                <a class="menu-side-link active" data-menu-jump="snacks" href="#menu-category-snacks"><span>01</span><span>Quick bites</span><small lang="hi">झटपट</small></a>
+                                <a class="menu-side-link" data-menu-jump="north" href="#menu-category-north"><span>02</span><span>North Indian mains</span><small lang="hi">उत्तर भारतीय</small></a>
+                                <a class="menu-side-link" data-menu-jump="breads" href="#menu-category-breads"><span>03</span><span>Indian breads</span><small lang="hi">रोटी · नान</small></a>
+                                <a class="menu-side-link" data-menu-jump="combos" href="#menu-category-combos"><span>04</span><span>Combos & thalis</span><small lang="hi">थाली</small></a>
+                                <a class="menu-side-link" data-menu-jump="rice" href="#menu-category-rice"><span>05</span><span>Rice & raita</span><small lang="hi">चावल · रायता</small></a>
+                                <a class="menu-side-link" data-menu-jump="south" href="#menu-category-south"><span>06</span><span>South Indian</span><small lang="hi">दक्षिण भारतीय</small></a>
+                                <a class="menu-side-link" data-menu-jump="soups" href="#menu-category-soups"><span>07</span><span>Soups</span><small lang="hi">सूप</small></a>
+                                <a class="menu-side-link" data-menu-jump="chinese" href="#menu-category-chinese"><span>08</span><span>Chinese & continental</span><small lang="hi">चाइनीज़</small></a>
+                                <a class="menu-side-link" data-menu-jump="starters" href="#menu-category-starters"><span>09</span><span>Tandoori starters</span><small lang="hi">तंदूरी</small></a>
+                                <a class="menu-side-link" data-menu-jump="mithai" href="#menu-category-mithai"><span>10</span><span>Mithai & sweets</span><small lang="hi">मिठाई</small></a>
+                            </nav>
+                        </aside>
+
+                        <div class="menu-content">
+                            <div class="menu-grid" id="menu-grid"></div>
+                            <p class="menu-no-results hidden" id="menu-no-results">No dishes found. Try another search.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-card-foot"><span>KALI GHATA · EST. 1987</span><span>✦</span><span>SAMPLE PRICES IN INDIAN RUPEES · SUBJECT TO CHANGE</span></div>
+                </div>
+            </div>
+
+            <div class="menu-cart-bar" id="menu-cart-bar">
+                <span class="menu-cart-count"><strong data-cart-count>0</strong> items</span>
+                <strong class="menu-cart-total" id="cart-bar-total">₹0</strong>
+                <button type="button" data-open-cart>View order <span>→</span></button>
+            </div>
+        </section>
+
+        <section class="reviews" id="reviews">
+            <div class="reviews-copy">
+                <p class="eyebrow">05 / THE WORD AROUND TOWN</p>
+                <h2>Good food.<br><span class="emphasis">Good word.</span></h2>
+                <p>These ratings are shown in the business-listing screenshot supplied for this project. They are a snapshot, not a live feed.</p>
+            </div>
+            <div class="rating-receipt">
+                <div class="receipt-top">KALI GHATA · CUSTOMER RATINGS</div>
+                <div class="rating-row"><span>Dining</span><strong>4.0 <small>/ 5</small></strong><span>811 ratings</span></div>
+                <div class="rating-row"><span>Delivery</span><strong>4.3 <small>/ 5</small></strong><span>26.1K ratings</span></div>
+                <div class="receipt-rule"></div>
+                <p>THANK YOU FOR KEEPING LOCAL FAVOURITES GOING.</p>
+                <div class="receipt-bars" aria-hidden="true"></div>
+                <span class="receipt-foot">RATING SNAPSHOT · VERIFY BEFORE PUBLICATION</span>
+            </div>
+        </section>
+
+        <section class="visit" id="visit">
+            <div class="visit-copy">
+                <p class="eyebrow">06 / COME BY · दुकान पर आइए</p>
+                <h2>Find the<br><em>Kali Ghata sign.</em></h2>
+                <p class="visit-intro">Step into Kali Ghata for traditional sweets, everyday snacks and a menu full of restaurant favourites.</p>
+                <p class="visit-address">Arya Samaj Road,<br>Uttam Nagar, New Delhi, India</p>
+                <p class="visit-hours">Opens at <strong>8:00 AM</strong><br><span>Closing time not confirmed.</span></p>
+                <div class="visit-actions">
+                    <a class="pill-button pill-button-green" href="https://www.google.com/maps/search/?api=1&query=Kali+Ghata+Arya+Samaj+Road+Uttam+Nagar+New+Delhi">Get directions ↗</a>
+                    <a class="pill-button pill-button-outline-dark" href="tel:+919205150220">Call 92051 50220</a>
+                </div>
+                <p class="visit-whatsapp"><a href="https://wa.me/919205150220">WhatsApp the shop ↗</a></p>
+            </div>
+            <div class="visit-photo-wrap">
+                <img src="images/kali-ghata-storefront.webp" alt="Kali Ghata's arched storefront and entrance in New Delhi">
+                <span>ARYA SAMAJ ROAD · UTTAM NAGAR</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="footer-awning"><span class="awning-fringe"></span></div>
+        <div class="footer-board">
+            <div class="footer-sign">
+                <div class="sign-logo"><img src="images/kali-ghata-logo.webp" alt="Kali Ghata logo"></div>
+                <div class="sign-text"><p>TRADITIONAL INDIAN SWEETS</p><h2>Kali Ghata</h2><span>ESTABLISHED 1987</span></div>
+                <ul class="sign-boards"><li>SWEETS</li><li>SNACKS</li><li>BAKERY</li><li>CHAAT</li><li>RESTAURANT</li></ul>
+            </div>
+            <div class="footer-columns">
+                <div><h3>VISIT</h3><p>Arya Samaj Road<br>Uttam Nagar, New Delhi</p><a href="https://www.google.com/maps/search/?api=1&query=Kali+Ghata+Arya+Samaj+Road+Uttam+Nagar+New+Delhi">Directions ↗</a></div>
+                <div><h3>ORDER</h3><p>Call or message the shop.</p><a href="https://wa.me/919205150220">WhatsApp ↗</a><a href="tel:+919205150220">+91 92051 50220</a></div>
+                <div><h3>ON THIS PAGE</h3><a href="#top">Home</a><a href="#about">About</a><a href="#counters">Food counters</a><a href="#mithai">Mithai</a><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div>
+            </div>
+            <div class="project-note" id="project-note">
+                <p><strong>Note:</strong> This website was developed as an academic project for IIM Bangalore's BBA (Web Development course). It is used for academic purposes only, with the permission of the owner of Kali Ghata. It is not Kali Ghata's official website, is not commissioned by Kali Ghata, and is not used commercially.</p>
+            </div>
+            <div class="footer-bottom"><span>© KALI GHATA · NEW DELHI</span><span>TRADITION ON EVERY TABLE · EST. 1987</span><a href="#top">BACK TO TOP ↑</a></div>
+        </div>
+    </footer>
+
+    <div class="mobile-actionbar"><a href="tel:+919205150220">CALL</a><a href="https://www.google.com/maps/search/?api=1&query=Kali+Ghata+Arya+Samaj+Road+Uttam+Nagar+New+Delhi">DIRECTIONS</a><button type="button" data-open-cart>YOUR ORDER <span class="cart-count" data-cart-count>0</span></button></div>
+
+    <div class="drawer" id="cart-drawer" aria-hidden="true">
+        <div class="drawer-scrim" data-close-cart></div>
+        <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+            <div class="drawer-head"><div><p class="eyebrow">KALI GHATA · YOUR BAG</p><h2 id="drawer-title">Your order.</h2></div><button class="drawer-close" type="button" data-close-cart aria-label="Close order">×</button></div>
+            <div class="drawer-items" id="drawer-items"><p class="empty-cart">Your bag is empty. Add something delicious.</p></div>
+            <div class="drawer-total"><span>ESTIMATED SUBTOTAL</span><strong id="cart-total">₹0</strong></div>
+            <p class="drawer-note">Prices shown are sample estimates for this project preview. Final pricing, availability and delivery are confirmed on WhatsApp.</p>
+            <div class="order-fields"><label for="order-name">Your name (optional)</label><input id="order-name" type="text" autocomplete="name"><label for="order-note">Order note (optional)</label><input id="order-note" type="text"></div>
+            <a class="send-order" id="send-order" href="https://wa.me/919205150220" target="_blank" rel="noopener">Send enquiry on WhatsApp ↗</a>
+            <button class="clear-cart" id="clear-cart" type="button">Clear bag</button>
+        </div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="custom-cursor" id="custom-cursor" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
