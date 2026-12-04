@@ -2,7 +2,7 @@
 
 > **Academic Project Notice:** This website was developed as part of the Website Development assignment for IIM Bangalore's BBA programme. It is an independent student project created for educational purposes and is not the official website of Kali Ghata or commissioned by the business.
 
-A digital showcase for **Kali Ghata**, a traditional Indian sweets and food store established in 1987, located on Arya Samaj Road, Uttam Nagar, New Delhi. The project brings together the store's sweets, food collections, menu and business information through an interactive digital experience. The website aims to give the business a digital presence while making it easier for visitors to explore its offerings, browse food categories and enquire about orders.
+A digital showcase for **Kali Ghata**, a traditional Indian sweets and food store established in 1987, located on Arya Samaj Road, Uttam Nagar, New Delhi. This website project brings together the store's sweets, food collections, menu and business information through an interactive digital experience making it easier for visitors to explore its offerings, browse food categories and enquire about orders.
 
 
 ---
