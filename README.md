@@ -1,37 +1,40 @@
-# Kali Ghata Website Project
+# Kali Ghata
 
-A website developed as an academic project to showcase Kali Ghata, a traditional Indian sweets and snacks store located in Uttam Nagar, New Delhi.
+> **Academic Project Notice:** This website was developed as part of the Website Development assignment for IIM Bangalore's BBA programme. It is an independent student project created for educational purposes and is not the official website of Kali Ghata or commissioned by the business.
 
-## About the Business
+A digital showcase for **Kali Ghata**, a traditional Indian sweets and food store established in 1987, located on Arya Samaj Road, Uttam Nagar, New Delhi. The project brings together the store's sweets, food collections, menu and business information through an interactive digital experience.
 
-Kali Ghata is a traditional sweets and food store established in 1987. The website highlights its products, food categories, menu and store information.
+---
+
+## About the Project
+
+The website aims to give the business a digital presence while making it easier for visitors to explore its offerings, browse food categories and enquire about orders.
 
 ## Website Features
 
-- Home page with business introduction
-- About section
-- Food category carousel
-- Mithai and gift-box showcase
-- Interactive food menu
-- Menu search functionality
-- Shopping cart with quantity controls
-- WhatsApp ordering enquiry
-- Customer ratings section
-- Store location and contact information
-- Responsive design for desktop and mobile
+- **Homepage:** Introduction to the business and its identity.
+- **Food Counters:** Interactive carousel featuring different food categories.
+- **Mithai Collection:** Dedicated showcase for traditional sweets and gift boxes.
+- **Digital Menu:** Organised food menu with category navigation.
+- **Menu Search:** Search functionality to find dishes quickly.
+- **Shopping Cart:** Add items and adjust quantities.
+- **WhatsApp Enquiry:** Prepare an order enquiry through WhatsApp.
+- **Customer Ratings:** Display of available customer rating information.
+- **Store Information:** Location, contact details and storefront photographs.
+- **Responsive Design:** Layout adapted for desktop and mobile devices.
 
 ## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- GSAP for animations
+- GSAP (GreenSock Animation Platform)
 - Google Fonts
 
 ## Project Structure
 
 ```text
-Kali-Ghata-Website/
+Kali-Ghata/
 │
 ├── index.html
 ├── style.css
@@ -42,14 +45,23 @@ Kali-Ghata-Website/
 └── images/
     ├── kali-ghata-logo.webp
     ├── kali-ghata-storefront.webp
+    ├── festive-brand-artwork.webp
+    ├── premium-mithai-gift-box.webp
     ├── samosa-board-1100.webp
+    ├── paneer-curry-kadai-1100.webp
     └── other website images
 ```
 
 ## Live Website
 
-Hosted using GitHub Pages.
+[Visit the Kali Ghata Website](https://khushaalarora.github.io/Kali-Ghata/)
 
-## Disclaimer
+## Source Code
 
-This website has been developed for educational purposes as part of an academic project. It is an independent student project and is not the official website of Kali Ghata. Product availability, pricing and ordering details should be confirmed with the store.
+[View GitHub Repository](https://github.com/Khushaalarora/Kali-Ghata)
+
+## Important Information
+
+The website is a front-end academic project. The cart and WhatsApp functionality are intended for order enquiries. No online payments are processed, and the website does not independently confirm orders, delivery availability or final pricing.
+
+Product images are used for illustrative purposes. Actual products and availability may vary.
